@@ -4,7 +4,7 @@
 ## 10. Implementation of programs using pointer arithmetic.
 # Ex.No:21
   Implement a C program to demonstrate call by value and call by reference by swapping two integers using separate functions.
-# Date : 
+# Date : 02.12.2026
 # Aim:
  To implement a C program that illustrates the difference between call by value and call by reference by swapping two integer variables using two separate functions.
 # Algorithm:
@@ -39,7 +39,11 @@
 ### Step 12: 
   Stop
 # Program:
+<img width="745" height="531" alt="image" src="https://github.com/user-attachments/assets/47ec312c-f005-41e6-b137-2d333a3275ed" />
+
 # Output:
+<img width="552" height="185" alt="image" src="https://github.com/user-attachments/assets/f7368def-598c-495a-96c6-6b46e08cdc1c" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -48,7 +52,7 @@
 # IAPR-5- Module 5 - FoC
 # Ex.No:22
   Implement a C program to generate the Fibonacci series using a recursive function. The program should accept a positive integer n and display the first n terms of the Fibonacci sequence.
-# Date : 
+# Date : 02.12.2026
 # Aim:
   To implement a C program that uses a recursive function to generate and display the Fibonacci series for a given number of terms.
 # Algorithm:
@@ -77,7 +81,11 @@
 ### Step 10:
   Stop
 # Program:
+<img width="470" height="445" alt="image" src="https://github.com/user-attachments/assets/bf2cacfa-2de9-4e30-8bb3-949f6203f76f" />
+
 # Output:
+<img width="565" height="127" alt="image" src="https://github.com/user-attachments/assets/c6b6a70a-0a22-4c31-8ada-e2de2b5997e1" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -86,7 +94,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-5- Module 5 - FoC
 # Ex.No:23
    Implement a C program to demonstrate recursion by printing a sequence of even or odd numbers from a given lower limit to an upper limit, with each recursive call progressing by 2.
-# Date : 
+# Date : 02.12.2026
 # Aim:
   To implement a C program that uses a recursive function to print even or odd numbers in a specified range based on the starting value provided by the user.
 # Algorithm:
@@ -119,7 +127,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 12:
   Stop
 # Program:
+<img width="632" height="526" alt="image" src="https://github.com/user-attachments/assets/b910f912-d38f-4c14-a7b0-ad3383bdf2ce" />
+
 # Output:
+<img width="518" height="235" alt="image" src="https://github.com/user-attachments/assets/d7afdec1-cd09-47c8-9906-8854d8c476d0" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -128,7 +140,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-5- Module 5 - FoC
 # Ex.No:24
    Implement a C program that dynamically allocates memory using calloc(), accepts integer inputs from the user, computes their sum, and prints the sum.
-# Date : 
+# Date : 02.12.2026
 # Aim:
   To implement a C program that dynamically allocates memory for an array of integers using calloc(), accepts elements from the user, computes their sum, and displays the sum.
 # Algorithm:
@@ -161,7 +173,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+<img width="481" height="407" alt="image" src="https://github.com/user-attachments/assets/0eb359fd-d867-4091-a238-a721d662ed49" />
+
 # Output:
+<img width="677" height="201" alt="image" src="https://github.com/user-attachments/assets/63e02f89-42a4-44d9-a40e-8f76e8c2db67" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -170,7 +186,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-5- Module 5 - FoC
 # Ex.No:25
    Implement a C program that reads a set of integers into an array and displays the array elements using a user-defined function.
-# Date : 
+# Date : 02.12.2026
 # Aim:
   To implement a C program that reads integers into an array and displays the elements using a user-defined function.
 # Algorithm:
@@ -197,6 +213,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="411" height="408" alt="image" src="https://github.com/user-attachments/assets/e550a8e4-b9e1-4378-9244-d9d0d8bc0840" />
+
 # Output:
+<img width="575" height="111" alt="image" src="https://github.com/user-attachments/assets/0a30619e-4f68-4981-8718-6b8be51c81b2" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
